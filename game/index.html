@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Hollow — gather, build, survive the night</title>
+<meta name="description" content="Ember Hollow: an original top-down survival game. Gather wood, stone and food by day, craft tools, raise a campfire and shelter, and survive the wolves of the night.">
+<meta name="theme-color" content="#0a0d10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317100d'/%3E%3Cpath d='M16 5c5 6 8 9 8 14a8 8 0 1 1-16 0c0-4 2-6 5-9 0 3 1 5 3 5 1-4 1-6 0-10z' fill='%23ff8b3d'/%3E%3Cpath d='M16 15c2 3 3 4 3 6a3 3 0 1 1-6 0c0-2 2-3 3-6z' fill='%23ffe6a8'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: dark;
+    --ink: #07080c;
+    --bark: #241a16;
+    --ember: #ff8b3d;
+    --text: #f3e4cc;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    overflow: hidden;
+    background:
+      radial-gradient(120% 90% at 50% 18%, #1a1d24 0%, #0b0d12 48%, #06070a 100%);
+    display: grid;
+    place-items: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+  #game {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #0c1210;
+    border-radius: 4px;
+    box-shadow:
+      0 0 0 1px rgba(197, 138, 88, 0.18),
+      0 30px 90px rgba(0, 0, 0, 0.75),
+      0 0 120px rgba(255, 120, 50, 0.06);
+    touch-action: none;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  noscript {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 2rem;
+    text-align: center;
+    background: #07080c;
+    color: var(--text);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Ember Hollow game world: a survivor, campfire, shelter and wolves seen from above" role="img"></canvas>
+<p id="status" class="sr-only" aria-live="polite">Loading Ember Hollow.</p>
+<noscript>Ember Hollow needs JavaScript to run. It plays offline in desktop Chrome.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

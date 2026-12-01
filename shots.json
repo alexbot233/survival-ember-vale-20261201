@@ -1,0 +1,22 @@
+[
+  {
+    "name": "1-start.jpg",
+    "query": "?shot=title&seed=1",
+    "description": "Title card at dusk over a staged camp: Ember Hollow, the gather-build-survive loop, full controls and the begin button."
+  },
+  {
+    "name": "2-play.jpg",
+    "query": "?shot=day&seed=1",
+    "description": "Daylight play: axe equipped, stocked hotbar and stores, health and hunger bars, a lit campfire, workbench and lean-to shelter, ashwood, boulders, emberberries and ashcaps around the clearing."
+  },
+  {
+    "name": "3-end.jpg",
+    "query": "?shot=night&seed=1",
+    "description": "Deep night: dark blue palette and low mist, three wolves closing in, campfire glow on the survivor, spear ready, health and hunger spent, threat banner overhead."
+  },
+  {
+    "name": "4-craft.jpg",
+    "query": "?shot=craft&seed=1",
+    "description": "Field Notes crafting menu open at a workbench with wood and stone stocked; stone axe and ash spear recipes with costs, craft tags and the loop tip; build tab one click away."
+  }
+]
